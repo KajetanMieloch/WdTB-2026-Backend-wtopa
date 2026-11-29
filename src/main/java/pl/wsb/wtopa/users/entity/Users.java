@@ -50,4 +50,10 @@ public class Users {
     public UserAccount getAccount() {
         return account;
     }
+
+    public String getName() {return name;}
+
+    public String getSurname() {return surname;}
+
+    public String getEmail() {return email;}
 }
