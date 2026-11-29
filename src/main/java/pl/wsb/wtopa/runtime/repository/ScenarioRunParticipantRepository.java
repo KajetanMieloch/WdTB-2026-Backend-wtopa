@@ -8,6 +8,11 @@ import pl.wsb.wtopa.runtime.entity.ScenarioRunParticipant;
 
 public interface ScenarioRunParticipantRepository extends JpaRepository<ScenarioRunParticipant, Long> {
 
-    /** Udziały w przebiegach jednej osoby: zapytanie prowadzi przez relację user → email. */
+    /**
+     * Udziały w przebiegach jednej osoby: zapytanie prowadzi przez relację user →
+     * email.
+     */
     List<ScenarioRunParticipant> findByUser_Email(String email);
+
+    List<ScenarioRunParticipant> findByUser_SurnameOrderByPointsDesc(String surname);
 }
