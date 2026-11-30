@@ -1,4 +1,4 @@
-package pl.wsb.wtopa.users.entity.repository;
+package pl.wsb.wtopa.users.repository;
 
 import java.util.List;
 
