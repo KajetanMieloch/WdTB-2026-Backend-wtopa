@@ -60,6 +60,10 @@ public class ScenarioRun {
     protected ScenarioRun() {
     }
 
+    public Long getId() {
+        return id;
+    }
+
     public Scenario getScenario() {
         return scenario;
     }

@@ -44,6 +44,14 @@ public class ScenarioRunParticipant {
     protected ScenarioRunParticipant() {
     }
 
+    public ScenarioRunParticipant(ScenarioRun scenarioRun, Users user, int points, int errors, int averageTimeSeconds) {
+        this.scenarioRun = scenarioRun;
+        this.user = user;
+        this.points = points;
+        this.errors = errors;
+        this.averageTimeSeconds = averageTimeSeconds;
+    }
+
     public Long getId() {
         return id;
     }

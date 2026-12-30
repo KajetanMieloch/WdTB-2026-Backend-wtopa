@@ -32,4 +32,7 @@ public interface ScenarioRunParticipantRepository extends JpaRepository<Scenario
             order by sum(p.points) desc
             """)
     List<UserRanking> ranking();
+
+    /** LAB 05: czy ten użytkownik ma już wynik w tym przebiegu (reguła przy dodawaniu). */
+    boolean existsByScenarioRun_IdAndUser_Id(Long scenarioRunId, Long userId);
 }
