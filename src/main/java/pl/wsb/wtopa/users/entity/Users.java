@@ -47,6 +47,10 @@ public class Users {
     @JoinColumn(name = "user_account_id")
     private UserAccount account;
 
+    public Long getId() {
+        return id;
+    }
+
     public UserAccount getAccount() {
         return account;
     }
